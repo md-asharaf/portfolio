@@ -60,7 +60,7 @@ export const ResumeCard = ({
               <div className="flex flex-col items-start space-y-1">
                 {subtitle && <div className="font-sans text-xs sm:text-sm font-semibold">{subtitle}</div>}
                 <h3 className="inline-flex items-start leading-none text-xs shrink-0">
-                  <Icons.threads className="mr-1 text-muted-foreground dark:text-muted-foreground/70" /> <Link href={href} className="hover:underline" onClick={(e) => e.stopPropagation()} target="_blank" rel="noopener noreferrer">
+                  <Icons.threads className="mr-1 text-muted-foreground dark:text-muted-foreground/70 shrink-0" /> <Link href={href} className="hover:underline" onClick={(e) => e.stopPropagation()} target="_blank" rel="noopener noreferrer">
                     {title}
                   </Link>
                 </h3>
